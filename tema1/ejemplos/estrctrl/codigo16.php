@@ -12,9 +12,11 @@
 // Muestra la salida como texto plano para que los saltos de línea se vean en el navegador
 header("Content-Type: text/plain; charset=utf-8");
 
-for ($fila = 1; $fila <= 3; $fila++) {
-    for ($puesto = 1; $puesto <= 4; $puesto++) {
-        echo "F{$fila}P{$puesto} ";
-    }
-    echo "\n";
-}
+// for ($fila = 1; $fila <= 3; $fila++) {
+//     for ($puesto = 1; $puesto <= 4; $puesto++) {
+//         echo "F{$fila}P{$puesto} ";
+//     }
+//     echo "\n";
+// }
+
+
